@@ -1,0 +1,14 @@
+[project]
+name = "perf-py"
+authors = [{ name = "Mateo Uldemolins", email = "mateo.uldemolins-nivela@inria.fr" }]
+version = "0.1"
+dependencies = [
+  "perfplot",
+  "scipy",
+  "numpy",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [
+  "."
+]
